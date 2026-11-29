@@ -190,6 +190,12 @@ a.no-style:active {
 	mask-composite: intersect;
 }
 
+.hover_big:hover::after {
+  content: "➤"; /* The arrow character */
+  margin-left: 10px;
+  transition: opacity 0.3s ease;
+}
+
 .pastor_element {
 	width: 186px;
 	text-align: center;
@@ -229,7 +235,23 @@ a.no-style:active {
 .preaching {
 	background-color: #474747;
 	height: 420px;
-	display: block;
+	display: inline-flex;
+	align-items: center;
+	padding: 0px 120px;
+	text-align: center;
+	color: white;
+}
+.preaching h1 {
+	padding: 10px 40px;
+	line-height: 38px;
+	font-weight: lighter;
+}
+.preaching a {
+	font-size: 20px;
+	font-weight: 500;
+	border: 2px solid;
+	border-radius: 3px;
+	padding: .3em 1em;
 }
 .line {
 	background-color: white;
@@ -239,5 +261,28 @@ a.no-style:active {
 .footer {
 	background-color: black;
 	height: 420px;
-	display: block;
+	display: flex;
+	color: white;
+	font-weight: bold;
+	
+	> div {
+		padding-top: 80px;
+		padding-left: 120px;
+		
+		> h3 {
+			text-decoration: underline;
+			margin-bottom: 5px;
+			text-align: center;
+		}
+		> p {
+			margin: 10px;
+		}
+		> a {
+			text-decoration: none;
+			color: #2ea3f2;
+		}
+		> table {
+			width: 280px;
+		}
+	}
 }
