@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Beliefs - Sovereign Grace Baptist Church</title>
+	<link id="icon" rel="icon" href="images\favicon32.png" type="image/x-icon">
+	<script defer src="script.js"></script>
+	<script>
+		let intervalId;
+		let intervalId_2;
+
+		document.addEventListener("DOMContentLoaded", function() {
+			intervalId = scrollInit(document.getElementById('carousel'), 6000);
+		});
+		
+		document.addEventListener("DOMContentLoaded", function() {
+			intervalId_2 = scrollInit(document.getElementById('carousel_2'), 7000);
+		});
+	</script>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<span class="menu">
+		<img src="images/logo.png" alt="Logo" width="40" height="40" style="margin-right: 10px">
+		<a class="no-style wide_menu" href="index.html" title="Home Page">
+			<span>HOME PAGE</span>
+		</a>
+		<a class="no-style wide_menu" href="beliefs.html" title="Beliefs">
+			<span class="current_page">BELIEFS</span>
+		</a>
+		<a class="no-style wide_menu" href="leadership.html" title="Leadership">
+			<span>LEADERSHIP</span>
+		</a>
+		<a class="no-style wide_menu" href="community.html" title="Community">
+			<span>COMMUNITY</span>
+		</a>
+		<a class="no-style wide_menu" href="services.html" title="Services">
+			<span>SERVICES</span>
+		</a>
+		<a class="no-style wide_menu" href="sermons.html" title="Sermons">
+			<span>SERMONS</span>
+		</a>
+		<a class="no-style wide_menu" href="resources.html" title="Resources">
+			<span>RESOURCES</span>
+		</a>
+		<a class="no-style wide_menu" href="contact.html" title="Contact">
+			<span>CONTACT</span>
+		</a>
+		<a class="no-style" id="ham_menu"
+				style="margin-bottom: 7px; margin-left: auto; font-size: 20px; display: none;" 
+				href="javascript:void(0)" onclick="toggle_menu('dropdown-content');" title="Menu">
+			<span class="right_button">☰</span>
+		</a>
+		<a class="no-style wide_menu" style="margin-bottom: 4px; margin-left: auto;" href="#" title="Back">
+			<span class="right_button">BACK</span>
+		</a>
+	</span>
+	
+	<div id="dropdown-content" class="dropdown-content" style="display: none;">
+		<a href="index.html" title="Home Page">
+			<span>HOME PAGE</span>
+		</a>
+		<a href="beliefs.html" title="Beliefs">
+			<span class="current_page">BELIEFS</span>
+		</a>
+		<a href="leadership.html" title="Leadership">
+			<span>LEADERSHIP</span>
+		</a>
+		<a href="community.html" title="Community">
+			<span>COMMUNITY</span>
+		</a>
+		<a href="services.html" title="Services">
+			<span>SERVICES</span>
+		</a>
+		<a href="sermons.html" title="Sermons">
+			<span>SERMONS</span>
+		</a>
+		<a href="resources.html" title="Resources">
+			<span>RESOURCES</span>
+		</a>
+		<a href="contact.html" title="Contact">
+			<span>CONTACT</span>
+		</a>
+	</div>
+		
+	<span class="cover_image center" style="background-image: url('images/background-02.jpg');	background-repeat: no-repeat; text-shadow: 2px 2px 4px rgba(0, 0, 0, 1); height: 680px;">
+			<p style="text-align: center; transform: translateY(100px); color: #FFFFFF; font-size: 60px; font-weight: normal;">Our Beliefs</p>
+			<p style="text-align: center; transform: translateY(100px); font-size: 22px; color: #FFFFFF; ">Informed by the Word of God</p>
+	</span>
+	
+	
+	<span id="belief">
+		<br>
+		<br>
+		<br>
+		<br>
+		<h1 style="text-align: center;">Summary of What We Believe</h1>
+		<div id="belief_text">
+			<h2>We believe that the Bible is inspired</h1>
+			<ul>
+				<li>We believe that the Bible is the inspired, infallible, completed Word of God.</li>
+				<li>There is only one living and true God, existing in three Persons – the Father, the Son and the Holy Spirit, each eternally co-existent, co-equal and fully God.
+				<li>God is sovereign over all creation, and He directs all things in accordance with His eternal, immutable purpose.</li>
+			</ul>
+			<br>
+			<br>
+			<h2>The first man was created perfect</h2>
+			<ul>
+				<li>The first man was created perfect, but willfully disobeyed God and severed his communion with God, thus leaving his descendants – all mankind – at enmity with God and spiritually dead in their sin.</li>
+				<li>For no reason, other than to glorify His own Self, God in His eternal purpose chose to reconcile a multitude of people to Himself through the Person of His Son, the Lord Jesus Christ. For this multitude Jesus Christ took on the form of a man and became their perfect substitute on the cross, satisfying divine justice on their behalf. His sacrifice purchased all things necessary to ensure their eternal salvation.</li>
+			</ul>
+			<br>
+			<br>
+			<h2>God commands all men everywhere to repent</h2>
+			<ul>
+				<li>Although God commands men everywhere to repent, such is the power of sin that men will not of themselves obey this command. Therefore God, determined to save those for whom Christ died, calls them through the Gospel and draws them by the regenerating power of the Holy Spirit; who renews their minds, hearts and wills so that they freely trust in Christ. Those brought to faith in Christ are forgiven all their sins, declared perfectly righteous in Christ (justified) and adopted as God’s children.</li>
+				<li>Saving faith is of necessity accompanied by repentance, which involves the recognition of, sorrow over, and the turning away from all known sin, with a new desire to live in obedience to Jesus Christ</li>
+			</ul>
+			<br>
+			<br>
+			<h2>Jesus Christ is the Head of the Christian Church</h2>
+			<ul>
+				<li>Jesus Christ is alone the Head of the one true Christian Church, which is made up of those people who have been regenerated by the Holy Spirit. All these presently in-dwelt by the Holy Spirit, and by their words and deeds show their allegiance to Christ.</li>
+				<li>There are two ordinances that have been instituted by the Lord Jesus: believer’s baptism and the Lord’s Supper. Neither of these has, in themselves, the power to save men from their sins, but are outward symbols of inward, spiritual realities.</li>
+			</ul>
+			<br>
+			<br>
+			<h2>God has appointed a day of judgement</h2>
+			<ul>
+				<li>God, in His eternal purpose, has also appointed a day of judgement: a day in which He will judge all mankind in righteousness by Jesus Christ. Every human will appear before Christ to give an account of his or her life and to receive either everlasting life in the presence of God, or everlasting torment in hell.</li>
+			</ul>
+			<br>
+			<br>
+			<hr>
+			<br>
+			<h1>Confession</h1>
+			<p>We hold to the 1689 London Baptist Confession.</p>
+			
+			<h1>Denomination</h1>
+			<p>We are a part of the Sovereign Grace Fellowship of Canada.</p>
+			<br>
+		</div>
+		<br>
+		<br>
+		<br>
+	</span>
+	
+	
+	<span class="footer">
+		<div>
+			<h3>SERVICE TIMES</h3>
+			<table>
+				<tbody>
+					<tr>
+						<td>Sunday Worship Service</td>
+						<td>11:30 a.m.</td>
+					</tr>
+					<tr>
+						<td>Wednesday Prayer Meeting<sup>*</sup></td>
+						<td>7:30 p.m.</td>
+					</tr>
+					<tr>
+						<td>Saturday Bible Studies<sup>*</sup></td>
+						<td>2:00 p.m.</td>
+					</tr>
+				</tbody>
+			</table>
+			<span style="font-size: 80%; padding: 20px; line-height: 40px;">* Does not take place in church building.</span>
+		</div>
+		<div style="text-align: center; width: 300px">
+			<h3>LOCATION</h3>
+			<p>1274 Tote Road, London ON</p>
+			<p>(gathering in the London Free Reformed church building)</p>
+			<a href="mailto:info@sglondon.ca">info@sglondon.ca</a>
+		</div>
+	</span>
+</body>
+</html>

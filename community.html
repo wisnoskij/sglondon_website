@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Community - Sovereign Grace Baptist Church</title>
+	<link id="icon" rel="icon" href="images\favicon32.png" type="image/x-icon">
+	<script defer src="script.js"></script>
+	<script>
+		let intervalId;
+		let intervalId_2;
+
+		document.addEventListener("DOMContentLoaded", function() {
+			intervalId = scrollInit(document.getElementById('carousel'), 6000);
+		});
+		
+		document.addEventListener("DOMContentLoaded", function() {
+			intervalId_2 = scrollInit(document.getElementById('carousel_2'), 7000);
+		});
+	</script>
+	<link rel="stylesheet" href="styles.css">
+	<link rel="stylesheet" href="community.css">
+</head>
+<body>
+	<span class="menu">
+		<img src="images/logo.png" alt="Logo" width="40" height="40" style="margin-right: 10px">
+		<a class="no-style wide_menu" href="index.html" title="Home Page">
+			<span>HOME PAGE</span>
+		</a>
+		<a class="no-style wide_menu" href="beliefs.html" title="Beliefs">
+			<span>BELIEFS</span>
+		</a>
+		<a class="no-style wide_menu" href="leadership.html" title="Leadership">
+			<span>LEADERSHIP</span>
+		</a>
+		<a class="no-style wide_menu" href="community.html" title="Community">
+			<span class="current_page">COMMUNITY</span>
+		</a>
+		<a class="no-style wide_menu" href="services.html" title="Services">
+			<span>SERVICES</span>
+		</a>
+		<a class="no-style wide_menu" href="sermons.html" title="Sermons">
+			<span>SERMONS</span>
+		</a>
+		<a class="no-style wide_menu" href="resources.html" title="Resources">
+			<span>RESOURCES</span>
+		</a>
+		<a class="no-style wide_menu" href="contact.html" title="Contact">
+			<span>CONTACT</span>
+		</a>
+		<a class="no-style" id="ham_menu"
+				style="margin-bottom: 7px; margin-left: auto; font-size: 20px; display: none;" 
+				href="javascript:void(0)" onclick="toggle_menu('dropdown-content');" title="Menu">
+			<span class="right_button">☰</span>
+		</a>
+		<a class="no-style wide_menu" style="margin-bottom: 4px; margin-left: auto;" href="#" title="Back">
+			<span class="right_button">BACK</span>
+		</a>
+	</span>
+	
+	<div id="dropdown-content" class="dropdown-content" style="display: none;">
+		<a href="index.html" title="Home Page">
+			<span>HOME PAGE</span>
+		</a>
+		<a href="beliefs.html" title="Beliefs">
+			<span>BELIEFS</span>
+		</a>
+		<a href="leadership.html" title="Leadership">
+			<span>LEADERSHIP</span>
+		</a>
+		<a href="community.html" title="Community">
+			<span class="current_page">COMMUNITY</span>
+		</a>
+		<a href="services.html" title="Services">
+			<span>SERVICES</span>
+		</a>
+		<a href="sermons.html" title="Sermons">
+			<span>SERMONS</span>
+		</a>
+		<a href="resources.html" title="Resources">
+			<span>RESOURCES</span>
+		</a>
+		<a href="contact.html" title="Contact">
+			<span>CONTACT</span>
+		</a>
+	</div>
+		
+	<span class="center" style="background-image:radial-gradient(circle at center,rgba(102,133,221,0.37) 0%,rgba(31,31,71,0.81)), url('images/background-03.jpg'); background-repeat: no-repeat; text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);  height: 480px; width: 100%; min-width: 1000px; background-size: 100%;">
+			<p style="text-align: center; transform: translateY(100px); color: #FFFFFF; font-size: 60px;
+  font-weight: normal;">Our Community</p>
+			<p style="text-align: center; transform: translateY(100px); font-size: 22px; color: #FFFFFF; ">Reflecting His loving kindness</p>
+	</span>
+	
+	
+	<span id="community">
+		<br>
+		<br>
+		<br>
+		<br>
+		<span class="pastors">
+			<div class="pastor_element">
+				<img src="images/community-fellowship.jpg" alt="Fellowship">
+				<h6>Fellowship</h6>
+				<p><strong>A community that reflects</strong> His loving kindness and grace. A people united in Christ and devoted to fellowship and communion with each other. A community that is kind, tender-hearted, gentle and forgiving. That upholds one another in prayer, speaks the truth in love, bears one another’s burdens, and generously provides for others in times of need.</p>
+			</div>
+			<div class="pastor_element">
+				<img src="images/community-evangelism.jpg" alt="Evangelism">
+				<h6>Evangelism</h6>
+				<p><strong>Working to expand His kingdom</strong> through the proclamation of the gospel of Jesus Christ both locally and worldwide. We shall earnestly endeavor to find opportunities: to share the gospel locally through personal evangelism and globally by association with missionaries and mission services.</p>
+			</div>
+			<div class="pastor_element">
+				<img src="images/community-amglogo.jpg" alt="AMG Logo" style="height: initial;">
+				<h6>Missions</h6>
+				<p>AMG International is a global ministry connecting people with the gospel while meeting their deepest spiritual and physical needs.</p>
+				<img src="images/community-amg.jpg" alt="AMG Children">
+			</div>
+			<div class="pastor_element">
+				<img src="images/community-rntlogo.jpg" alt="R&T Logo" style="height: initial;">
+				<h6>Missions</h6>
+				<p>We further the gospel’s reach through long-term missionary mobilization, short-term theological training trips, strategic church partnerships, and ministry internships.</p>
+				<img src="images/community-rnt.jpg" alt="R&T Missions">
+			</div>
+		</span>
+		<br>
+	</span>
+	
+	
+	<span class="footer">
+		<div>
+			<h3>SERVICE TIMES</h3>
+			<table>
+				<tbody>
+					<tr>
+						<td>Sunday Worship Service</td>
+						<td>11:30 a.m.</td>
+					</tr>
+					<tr>
+						<td>Wednesday Prayer Meeting<sup>*</sup></td>
+						<td>7:30 p.m.</td>
+					</tr>
+					<tr>
+						<td>Saturday Bible Studies<sup>*</sup></td>
+						<td>2:00 p.m.</td>
+					</tr>
+				</tbody>
+			</table>
+			<span style="font-size: 80%; padding: 20px; line-height: 40px;">* Does not take place in church building.</span>
+		</div>
+		<div style="text-align: center; width: 300px">
+			<h3>LOCATION</h3>
+			<p>1274 Tote Road, London ON</p>
+			<p>(gathering in the London Free Reformed church building)</p>
+			<a href="mailto:info@sglondon.ca">info@sglondon.ca</a>
+		</div>
+	</span>
+</body>
+</html>
