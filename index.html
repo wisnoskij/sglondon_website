@@ -4,85 +4,14 @@
 	<meta charset="UTF-8">
 	<title>Home Page - Sovereign Grace Baptist Church</title>
 	<link id="icon" rel="icon" href="images\favicon32.png" type="image/x-icon">
-	<script defer src="script.js"></script>
-	<script>
-		let intervalId;
-		let intervalId_2;
-
-		document.addEventListener("DOMContentLoaded", function() {
-			intervalId = scrollInit(document.getElementById('carousel'), 6000);
-		});
-		
-		document.addEventListener("DOMContentLoaded", function() {
-			intervalId_2 = scrollInit(document.getElementById('carousel_2'), 7000);
-		});
-	</script>
+	<script defer src="home.js"></script>
+	<script defer src="header.js"></script>
+	<link rel="stylesheet" href="header.css">
 	<link rel="stylesheet" href="styles.css">
 	<link rel="stylesheet" href="carousel.css">
 </head>
 <body>
-	<span class="menu">
-		<img src="images/logo.png" alt="Logo" width="40" height="40" style="margin-right: 10px">
-		<a class="no-style wide_menu" href="index.html" title="Home Page">
-			<span class="current_page">HOME PAGE</span>
-		</a>
-		<a class="no-style wide_menu" href="beliefs.html" title="Beliefs">
-			<span>BELIEFS</span>
-		</a>
-		<a class="no-style wide_menu" href="leadership.html" title="Leadership">
-			<span>LEADERSHIP</span>
-		</a>
-		<a class="no-style wide_menu" href="community.html" title="Community">
-			<span>COMMUNITY</span>
-		</a>
-		<a class="no-style wide_menu" href="services.html" title="Services">
-			<span>SERVICES</span>
-		</a>
-		<a class="no-style wide_menu" href="sermons.html" title="Sermons">
-			<span>SERMONS</span>
-		</a>
-		<a class="no-style wide_menu" href="resources.html" title="Resources">
-			<span>RESOURCES</span>
-		</a>
-		<a class="no-style wide_menu" href="contact.html" title="Contact">
-			<span>CONTACT</span>
-		</a>
-		<a class="no-style" id="ham_menu"
-				style="margin-bottom: 7px; margin-left: auto; font-size: 20px; display: none;" 
-				href="javascript:void(0)" onclick="toggle_menu('dropdown-content');" title="Menu">
-			<span class="right_button">☰</span>
-		</a>
-		<a class="no-style wide_menu" style="margin-bottom: 4px; margin-left: auto;" href="#" title="Back">
-			<span class="right_button">BACK</span>
-		</a>
-	</span>
-	
-	<div id="dropdown-content" class="dropdown-content" style="display: none;">
-		<a href="index.html" title="Home Page">
-			<span class="current_page">HOME PAGE</span>
-		</a>
-		<a href="beliefs.html" title="Beliefs">
-			<span>BELIEFS</span>
-		</a>
-		<a href="leadership.html" title="Leadership">
-			<span>LEADERSHIP</span>
-		</a>
-		<a href="community.html" title="Community">
-			<span>COMMUNITY</span>
-		</a>
-		<a href="services.html" title="Services">
-			<span>SERVICES</span>
-		</a>
-		<a href="sermons.html" title="Sermons">
-			<span>SERMONS</span>
-		</a>
-		<a href="resources.html" title="Resources">
-			<span>RESOURCES</span>
-		</a>
-		<a href="contact.html" title="Contact">
-			<span>CONTACT</span>
-		</a>
-	</div>
+	<div id="header"></div>
 		
 	<span class="cover_image center" style="background-image: url('images/background-01.jpg');	background-repeat: no-repeat; text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);">
 			<p style="text-align: center; transform: translateY(200px); color: #FFFFFF; font-size: 60px;
@@ -225,33 +154,6 @@
 	<span class="line">
 	</span>
 	
-	<span class="footer">
-		<div>
-			<h3>SERVICE TIMES</h3>
-			<table>
-				<tbody>
-					<tr>
-						<td>Sunday Worship Service</td>
-						<td>11:30 a.m.</td>
-					</tr>
-					<tr>
-						<td>Wednesday Prayer Meeting<sup>*</sup></td>
-						<td>7:30 p.m.</td>
-					</tr>
-					<tr>
-						<td>Saturday Bible Studies<sup>*</sup></td>
-						<td>2:00 p.m.</td>
-					</tr>
-				</tbody>
-			</table>
-			<span style="font-size: 80%; padding: 20px; line-height: 40px;">* Does not take place in church building.</span>
-		</div>
-		<div style="text-align: center; width: 300px">
-			<h3>LOCATION</h3>
-			<p>1274 Tote Road, London ON</p>
-			<p>(gathering in the London Free Reformed church building)</p>
-			<a href="mailto:info@sglondon.ca">info@sglondon.ca</a>
-		</div>
-	</span>
+	<div id="footer"></div>
 </body>
 </html>

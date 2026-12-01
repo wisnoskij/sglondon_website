@@ -1,11 +1,9 @@
 // Check if device has dark theme
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
 	let favicon = document.getElementById('icon');
-	let favicon_href = favicon.href
+	let favicon_href = favicon.href;
 
 	//Check if already using the inverted dark theme icon, if not append 'i' at end.
-	//REQUIERMENT: Have have 2 icons one with the asme name as the other
-	//but with an appended 'i' at the end. The first name must not end in 'i'
 	let index = favicon_href.lastIndexOf('.') - 1;
 	if (favicon_href[index] !== 'i') { //if it is not already an inverted image
 		//insert 'i' at index (right before the extention)
@@ -23,7 +21,7 @@ function toggle_menu(element) {
 	return(false);
 }
 
-// carousel scrolling
+//carousel functions
 function scrollInit(carousel, interval) {
 	return(setInterval(() => { scrollNext(carousel); }, interval));
 // To stop the execution:
@@ -46,13 +44,13 @@ function scrollPrev(carousel) {
 	}
 }
 
+var intervalId;
+var intervalId_2;
 
+document.addEventListener("DOMContentLoaded", function() {
+	intervalId = scrollInit(document.getElementById('carousel'), 6000);
+});
 
-/* document.getElementById("carousel").
-Window is width 400, so 400px intivals where the scrolling happens
-scroll(x,y)/scrollTo	scroll to that index (will jump to next when a little over 50% there)
-scrollLeft				The current position of the scroll
-scrollLeftMax			The max position of the scroll
-scrollBy(x,y)			Scroll a certain amount, but always jump to next one, even if only 1px added.
-						Can have unexpected results if clicked too rapidly
-scrollIntoView()		When called on the child element, it jumps to that element */
+document.addEventListener("DOMContentLoaded", function() {
+	intervalId_2 = scrollInit(document.getElementById('carousel_2'), 7000);
+});

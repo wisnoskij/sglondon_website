@@ -1,0 +1,128 @@
+/* The top menu bar */
+.menu {
+	position: fixed !important;
+	width: 100%;
+	max-width: 100%;
+	height: 50px;
+
+	top: 0px;
+	bottom: auto;
+	left: 0px;
+	right: auto;
+	
+	z-index: 3;
+	background-color: #FFFFFF;
+	color: #000000;
+
+	box-sizing: border-box; /* Makes the padding stay on the screen*/
+	padding-right: 5% !important;
+	padding-left: 5% !important;
+
+	display: flex;
+	align-items: center;	/* vertical */
+
+	gap: 20px;
+
+	/* font */
+	font-family: 'Poppins',Helvetica,Arial,Lucida,sans-serif;
+	font-weight: 600;
+	font-size: 15px;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.current_page {
+	color: rgba(224,43,32,1) !important;
+}
+.right_button {
+	color: white;
+	background-color: black;
+	border: 2px solid white;
+	font-size: 10px;
+	
+	padding: 7px;
+	padding-top: 3px;
+	padding-bottom: 3px;
+	border-radius: 10px;
+}
+.right_button:hover {
+	color: rgba(232, 96, 88, 1);
+	border: 2px solid rgba(232, 96, 88, 1);
+}
+/* When scrolled down at all, get background of menu bar to white */
+@container scroll-state(stuck: top) {
+	.menu {
+		background-color: transparent;
+	}
+}
+@supports (animation-timeline: scroll()) {
+	.menu {
+		animation: nav-scroll linear both;
+		animation-timeline: scroll(root);
+		/* Transition completes after scrolling 250px */
+		animation-range: 0px 250px;
+	}
+@keyframes nav-scroll {
+	from {
+		background-color: transparent;
+		color: #FFFFFF;
+		box-shadow: none;
+	}
+	to {
+		background-color: #FFFFFF;
+		color: #000000;
+		box-shadow: 0 2px 18px rgba(0, 0, 0, .2);
+	}
+}
+/* Turn off Link styling */
+a.no-style,
+a.no-style:link,
+a.no-style:visited,
+a.no-style:hover,
+a.no-style:active {
+	color: inherit;          /* Matches parent text color */
+	text-decoration: none;   /* Removes underline */
+	background: transparent; /* Removes any background highlights */
+}
+@media (max-width:980px) {
+	.wide_menu {
+		display: none !important;
+	}
+	#ham_menu {
+		display: block !important;
+	}
+}
+@media (min-width:981px) {
+	.wide_menu {
+		display: block !important;
+	}
+	#ham_menu {
+		display: none !important;
+	}
+}
+
+/* Hamburder dropdown menu */
+.dropdown-content {
+	position: fixed;
+	background-color: #FFFFFF;
+	box-shadow: 0 2px 18px rgba(0, 0, 0, .2);
+	
+	top: 50px;
+    right: 50px;
+    z-index: 4;
+	
+	padding: 32px 46px;
+    border-radius: 50px;
+}
+.dropdown-content>a {
+	color: #000000;
+	font-family: 'Poppins',Helvetica,Arial,Lucida,sans-serif;
+	font-weight: 600;
+	font-size: xxx-large;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+	
+	text-decoration: none;
+	display: block;
+	line-height: 1.5em;
+}
+.dropdown-content a:hover {
+	background-color: #f1f1f1;
+}
