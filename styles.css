@@ -32,15 +32,6 @@ body {
 	transform: translateY(200px);
 	font-size: 60px;
 	font-weight: bold;
-	
-	/* centers it */
-	display: inline-block;
-	width: 2090px;
-	height: 1022px;
-	background-size: 2090px;
-
-	margin-left: 50%;
-	transform: translateX(-50%);
 }
 #subtitle {
 	transform: translateY(210px);
@@ -81,17 +72,4 @@ body {
     mask-image: linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent), linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
 	-webkit-mask-composite: source-in;
 	mask-composite: intersect;
-}
-
-
-#belief_text {
-	background-color: #f5f5f5;
-	width: 80%;
-	margin: auto;
-	padding: 1px 24px;
-}
-
-#belief h1, h2 {
-	color: black;
-	font-weight: normal;
 }
