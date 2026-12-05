@@ -150,10 +150,11 @@ a.no-style:active {
 
 #footer {
 	background-color: black;
-	height: 420px;
 	display: flex;
 	color: white;
 	font-weight: bold;
+	flex-wrap: wrap;
+	padding: 50px 0px;
 	
 	> div {
 		margin-left: 120px;

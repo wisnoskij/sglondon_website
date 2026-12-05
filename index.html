@@ -14,18 +14,17 @@
 <body>
 	<div id="header"></div>
 		
-	<span class="cover_image center" style="background-image: url('images/background-01.jpg');	background-repeat: no-repeat; text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);">
-			<p style="text-align: center; transform: translateY(200px); color: #FFFFFF; font-size: 60px;
-  font-weight: bold;">Sovereign Grace Baptist Church</p>
-			<p style="text-align: center; transform: translateY(210px); font-size: 22px; color: #FFFFFF; ">A loving community in Christ</p>
-	</span>
+	<div id="cover_image" class="center">
+			<p id="title">Sovereign Grace Baptist Church</p>
+			<p id="subtitle">A loving community in Christ</p>
+	</div>
 	
-	<svg style="width: 100%; height: 105px; margin-top: -104px; z-index: 2; position: absolute;" viewBox="0 0 105 105" preserveAspectRatio="none">
+	<svg id="cover_angle" viewBox="0 0 105 105" preserveAspectRatio="none">
 		<polygon points="0,100 105,0 105,105 0,105" fill="#FFFFFF" />
 	</svg>
 	
-	<span style="text-align: center; display: block; height: 600px;">
-		<h1 class="sub_heading">Welcome to Sovereign Grace Baptist Church</h1>
+	<div id="welcome">
+		<h1 id="sub_heading">Welcome to Sovereign Grace Baptist Church</h1>
 
 		We are a confessional, reformed Baptist church in London, Ontario, Canada<br>
 
@@ -33,7 +32,7 @@
 		
 		<div class="arrow_box">
 			<span class="arrow" onClick="clearInterval(intervalId); scrollPrev(document.getElementById('carousel'))">&lt;</span>
-			<ul id="carousel" class="carousel" style="width: 400px;">
+			<ul id="carousel" class="carousel">
 				<li>
 					<img class="image_fade" src="images/carousel-01.jpg" alt="Our Purpose" width="400">
 					<h2>Our Purpose</h2>
@@ -63,11 +62,11 @@
 			</ul>
 			<span class="arrow" onClick="clearInterval(intervalId); scrollNext(document.getElementById('carousel'))">&gt;</span>
 		</div>
-	</span>
+	</div>
 	
-	<span>
-		<ul id="carousel_2" class="carousel " style="padding: 0px; height: 680px">
-			<li style="display: flex;">
+	<div id="gathering">
+		<ul id="carousel_2" class="carousel">
+			<li>
 				<img class="carousel_oimg" src="images/carousel_2-1.jpg" alt="Gathering for Worship">
 				<div class="carousel_overlay">
 					<h1>Gathering for Worship</h1>
@@ -77,7 +76,7 @@
 					<h3><a class="no-style hover_big" href="services.html">Learn More</a></h3>
 				</div>
 			</li>
-			<li style="display: flex;">
+			<li>
 				<img class="carousel_oimg" src="images/carousel_2-2.jpg" alt="Gathering for Prayer">
 				<div class="carousel_overlay">
 					<h1>Gathering for Prayer</h1>
@@ -87,7 +86,7 @@
 					<h3><a class="no-style hover_big" href="services.html">Learn More</a></h3>
 				</div>
 			</li>
-			<li style="display: flex;">
+			<li>
 				<img class="carousel_oimg" src="images/carousel_2-3.jpg" alt="Gathering for Discipleship">
 				<div class="carousel_overlay">
 					<h1>Gathering for Discipleship</h1>
@@ -97,7 +96,7 @@
 					<h3><a class="no-style hover_big" href="services.html">Learn More</a></h3>
 				</div>
 			</li>
-			<li style="display: flex;">
+			<li>
 				<img class="carousel_oimg" src="images/carousel-04.jpg" alt="Gathering for Fellowship">
 				<div class="carousel_overlay">
 					<h1>Gathering for Fellowship</h1>
@@ -112,11 +111,11 @@
 			<span id="car2_prev" class="arrow" onClick="clearInterval(intervalId_2); scrollPrev(document.getElementById('carousel_2'))">&lt;</span>
 			<span id="car2_next" class="arrow" onClick="clearInterval(intervalId_2); scrollNext(document.getElementById('carousel_2'))">&gt;</span>
 		</div>
-	</span>
+	</div>
 	
-	<span>
-		<h1 style="text-align: center; font-weight: 300; font-size: 52px; margin-bottom: 60px;">Our Pastors</h1>
-		<span class="pastors">
+	<div id="pastors">
+		<h1>Our Pastors</h1>
+		<div>
 			<div class="pastor_element">
 				<img src="images/pastor-chuck.jpg" alt="Our Purpose">
 				<h4>Chuck Stover</h4>
@@ -141,16 +140,16 @@
 				<h6>Featured Preacher</h6>
 				<p>Don served in full-time pastoral ministries in 2 Baptist churches for a total of 27 years. He is currently very busy with his itinerant ministry and confernece speaking.</p>
 			</div>
-		</span>
-	</span>
+		</div>
+	</div>
 	
-	<span class="preaching">
+	<div id="preaching">
 		<div>
 			<h1>Expositional Preaching with Life Changing Application</h1>
 			<a class="no-style hover_big" href="sermons.html">Listen To Sermons</a>
 		</div>
 		<iframe width="455" height="255" src="https://www.youtube.com/embed/cg1HZR6Rq-A?si=qn6uNENvHBdjzAXG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-	</span>
+	</div>
 	
 	<span id="line"></span>
 	

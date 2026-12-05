@@ -12,8 +12,14 @@ body {
 	font-weight: 500;
 }
 
-/* Centers things */
-.center {
+#cover_image {
+	background-image: url('images/background-01.jpg');
+	background-repeat: no-repeat;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+	color: #FFFFFF;
+	text-align: center;
+	
+	
 	display: inline-block;
 	width: 2090px;
 	height: 1022px;
@@ -22,9 +28,27 @@ body {
 	margin-left: 50%;
 	transform: translateX(-50%);
 }
+#title {
+	transform: translateY(200px);
+	font-size: 60px;
+	font-weight: bold;
+	
+	/* centers it */
+	display: inline-block;
+	width: 2090px;
+	height: 1022px;
+	background-size: 2090px;
+
+	margin-left: 50%;
+	transform: translateX(-50%);
+}
+#subtitle {
+	transform: translateY(210px);
+	font-size: 22px;
+}
 
 /* Inserts a child element for the gradient */
-.cover_image::before {
+#cover_image::before {
 	content: "";
 	position: absolute;
 	inset: 0;
@@ -35,10 +59,21 @@ body {
 /* The image is static and falls off the sides when browser in <2090px
 	, after the image stakes to fill the width */
 @media (min-width:2091px) {
-	.cover_image {
+	#cover_image {
 		background-size: 100%;
 		width: 100%
 	}
+}
+
+.center {
+
+	display: inline-block;
+	width: 2090px;
+	height: 1022px;
+	background-size: 2090px;
+
+	margin-left: 50%;
+	transform: translateX(-50%);
 }
 
 .image_fade {
@@ -47,13 +82,6 @@ body {
 	-webkit-mask-composite: source-in;
 	mask-composite: intersect;
 }
-
-.hover_big:hover::after {
-  content: "➤"; /* The arrow character */
-  margin-left: 10px;
-  transition: opacity 0.3s ease;
-}
-
 
 
 #belief_text {

@@ -1,70 +1,124 @@
+#cover_angle {
+	width: 100%;
+	height: 105px;
+	margin-top: -104px;
+	z-index: 2;
+	position: absolute;
+}
+
+
+#welcome {
+	text-align: center;
+}
+
 #sub_heading {
 	color: #333;
 	padding-bottom: 10px;
 	line-height: 1em;
 	font-weight: 500;
 }
-.pastor_element {
-	width: 186px;
-	text-align: center;
-	padding-bottom: 50px;
-	
-	> h4, h6 {
-		margin: 0px;
-		color: #333;
-		font-weight: 500;
-	}
-	> h4 {
-		font-size: 20px;
-	}
-	> h6 {
-		font-size: 16px;
-	}
-	> p {
-		margin:	5px;
-	}
-	> img {
-		border-radius: 50%;
-		width: 186px;
-		height: 186px;
-		border-width: 2px;
-		border-style: solid;
-	}
-}
-.pastors {
-	display: flex;
-	justify-content: center;
-	gap: 40px;
-	flex-wrap: wrap;
-	padding-left: 50px;
-    padding-right: 50px;
+
+
+#carousel {
+	width: 400px;
 }
 
-.preaching {
+
+#carousel_2 {
+	padding: 0px;
+	height: 680px;
+	> li {
+		display: flex;
+	}
+}
+
+
+#pastors {
+	> h1 {
+		text-align: center;
+		font-weight: 300;
+		font-size: 52px;
+		margin-bottom: 60px;
+	}
+	> div {
+		display: flex;
+		justify-content: center;
+		gap: 40px;
+		flex-wrap: wrap;
+		padding-left: 50px;
+		padding-right: 50px;
+		
+		> .pastor_element {
+			width: 186px;
+			text-align: center;
+			padding-bottom: 50px;
+			
+			> h4, h6 {
+				margin: 0px;
+				color: #333;
+				font-weight: 500;
+			}
+			> h4 {
+				font-size: 20px;
+			}
+			> h6 {
+				font-size: 16px;
+			}
+			> p {
+				margin:	5px;
+			}
+			> img {
+				border-radius: 50%;
+				width: 186px;
+				height: 186px;
+				border-width: 2px;
+				border-style: solid;
+			}
+		}
+	}
+}
+
+
+#preaching {
 	background-color: #474747;
-	height: 420px;
-	display: inline-flex;
-	align-items: center;
-	padding: 0px 120px;
+	padding: 82px 0px;
 	text-align: center;
 	color: white;
-	width: 100%
-}
-.preaching h1 {
-	padding: 10px 40px;
-	line-height: 38px;
-	font-weight: lighter;
-}
-.preaching a {
-	font-size: 20px;
-	font-weight: 500;
-	border: 2px solid;
-	border-radius: 3px;
-	padding: .3em 1em;
+	width: 100%;
+	
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 40px;
+	flex-wrap: wrap;
+
+	> div {
+		width: 484px;
+		> h1 {
+			padding: 10px 40px;
+			line-height: 38px;
+			font-weight: lighter;
+		}
+		> a {
+			font-size: 20px;
+			font-weight: 500;
+			border: 2px solid;
+			border-radius: 3px;
+			padding: .3em 1em;
+		}
+	}
 }
 
 #line {
 	background-color: white;
 	height: 3px;
 	display: block;
+}
+
+
+/* MISC */
+.hover_big:hover::after {
+  content: "➤"; /* The arrow character */
+  margin-left: 10px;
+  transition: opacity 0.3s ease;
 }
