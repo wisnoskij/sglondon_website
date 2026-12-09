@@ -1,0 +1,25 @@
+#cover_image {
+	background-image: url('images/background-06.jpg') !important;
+	height: 680px;
+}
+
+#title {
+	transform: translateY(100px);
+	font-weight: normal;
+}
+#subtitle {
+	transform: translateY(80px);
+}
+
+#sermons {
+	text-align: center;
+	
+	h1, h2 {
+	color: black;
+	font-weight: normal;
+}
+
+#sermon_video {
+	width: 80%;
+	aspect-ratio: 16/9;
+}

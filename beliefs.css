@@ -8,7 +8,13 @@
 	font-weight: normal;
 }
 #subtitle {
-	transform: translateY(100px);
+	transform: translateY(80px);
+}
+
+#belief > h1 {
+	text-align: center;
+	color: black;
+	font-weight: normal;
 }
 
 #belief_text {
@@ -18,7 +24,7 @@
 	padding: 1px 24px;
 }
 
-#belief h1, h2 {
+#belief_text h1, h2 {
 	color: black;
 	font-weight: normal;
 }
