@@ -1,10 +1,7 @@
 #cover_image {
 	background-image:radial-gradient(circle at center,rgba(102,133,221,0.37) 0%,rgba(31,31,71,0.81)), url('images/background-03.jpg');
-	background-repeat: no-repeat;
 	height: 480px;
-	width: 100%;
 	min-width: 1000px;
-	background-size: 100%;
 }
 
 #title {
