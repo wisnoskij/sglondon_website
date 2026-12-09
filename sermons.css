@@ -14,12 +14,41 @@
 #sermons {
 	text-align: center;
 	
-	h1, h2 {
-	color: black;
-	font-weight: normal;
+	h1 {
+		color: black;
+		font-weight: normal;
+	}
+	h2 {
+		font-weight: normal;
+		margin-bottom: 0px;
+		margin-top: 12px;
+		color: #333;
+	}
 }
 
 #sermon_video {
 	width: 80%;
 	aspect-ratio: 16/9;
+}
+
+#sermon_list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 32px 80px;
+	flex-wrap: wrap;
+	padding-left: 50px;
+	padding-right: 50px;
+}
+.sermon {
+	width: 400px;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	height: fit-content;
+	background-color: #f5f5f5;
+}
+.sermon_details {
+	display: flex;
+	justify-content: space-between;
+	margin: 12px;
 }
