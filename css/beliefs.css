@@ -1,5 +1,5 @@
 #cover_image {
-	background-image: url('images/background-02.jpg') !important;
+	background-image: url('../images/background-02.jpg') !important;
 	height: 680px;
 	min-width: 1060px;
 }

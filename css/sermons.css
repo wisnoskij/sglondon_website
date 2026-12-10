@@ -1,5 +1,5 @@
 #cover_image {
-	background-image:radial-gradient(circle at center,rgba(102,133,221,0.37) 0%,rgba(31,31,71,0.81)), url('images/background-06.jpg');
+	background-image:radial-gradient(circle at center,rgba(102,133,221,0.37) 0%,rgba(31,31,71,0.81)), url('../images/background-06.jpg');
 	height: 680px;
 }
 
@@ -23,6 +23,7 @@
 		margin-bottom: 0px;
 		margin-top: 12px;
 		color: #333;
+		padding: 0px 12px;
 	}
 }
 

@@ -13,7 +13,7 @@ body {
 }
 
 #cover_image {
-	background-image: url('images/background-01.jpg');
+	background-image: url('../images/background-01.jpg');
 	background-repeat: no-repeat;
 	text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
 	color: #FFFFFF;

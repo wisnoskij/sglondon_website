@@ -18,7 +18,7 @@ fetch('sermon_list.txt').then(res => res.text()).then(data => {
 		}
 		
 		sermon_list.insertAdjacentHTML('beforeend', '<div class="sermon"><a class="no-style" href="'
-			+ values[0] + '"><h2>' + values[1] + '</h6></a><div class="sermon_details"><span>Pastor: <strong>'
-			+ values[2] + '</strong></span><span>Date: <strong>' + values[3] + '</strong></span></div></div>');
+			+ values[0] + '"><h2>' + values[1] + '</h6><div class="sermon_details"><span>Pastor: <strong>'
+			+ values[2] + '</strong></span><span>Date: <strong>' + values[3] + '</strong></span></div></a></div>');
 	}
 });
