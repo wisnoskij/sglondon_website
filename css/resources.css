@@ -65,6 +65,7 @@
 			width: 424px;
 			border-radius: 12%;
 			object-fit: cover;
+			margin-bottom: 24px;
 		}
 	}
 }
